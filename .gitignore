@@ -14,10 +14,12 @@ server/.env.*
 !client/.env.example
 !server/.env.example
 
-# Build outputs
+# Build outputs & deploy metadata
 dist/
 client/dist/
 build/
+.vercel
+client/.vercel
 
 # Logs & OS files
 *.log
