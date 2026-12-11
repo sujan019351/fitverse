@@ -134,7 +134,11 @@ export default function Body3DModel({
         {/* Real Human Photo Container (exact 832x1248 => 2:3 ratio) */}
         <div className="relative w-[240px] sm:w-[270px] aspect-[2/3] shrink-0 rounded-2xl overflow-hidden bg-[#050505]">
           <img
-            src={view === 'front' ? '/images/athlete-front.jpg' : '/images/athlete-back.jpg'}
+            src={
+              view === 'front'
+                ? `${import.meta.env.BASE_URL}images/athlete-front.jpg`
+                : `${import.meta.env.BASE_URL}images/athlete-back.jpg`
+            }
             alt={view === 'front' ? 'Real Human Front Anatomy' : 'Real Human Back Anatomy'}
             className="w-full h-full object-cover block pointer-events-none select-none"
             draggable={false}
